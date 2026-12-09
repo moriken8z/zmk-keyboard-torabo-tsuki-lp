@@ -14,6 +14,7 @@ include:
   - board: bmp_boost
     shield: torabo_tsuki_lp_right
     snippet: "studio-rpc-usb-uart split-central input-trackball input-listener"
+    cmake-args: -DCONFIG_ZMK_BLE_PASSKEY_ENTRY=y
     artifact-name: torabo_tsuki_lp_right_central
   - board: bmp_boost
     shield: torabo_tsuki_lp_left
