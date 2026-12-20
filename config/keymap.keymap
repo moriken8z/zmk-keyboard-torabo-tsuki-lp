@@ -131,10 +131,10 @@
         layer_1 {
             display-name = "Mac";
             bindings = <
-                &trans    &trans     &trans  &trans  &trans                  &trans  &trans  &trans  &trans          &trans
-                &trans    &trans     &trans  &trans  &trans                  &trans  &trans  &trans  &trans          &trans
-                &trans    &trans     &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans          &trans
-                &kp LGUI  &kp LCTRL  &trans  &trans  &trans  &trans  &trans  &trans  &none   &none   &kp LG(LS(N4))  &trans
+                &trans      &trans     &trans  &trans  &trans                  &trans  &trans  &trans  &trans          &trans
+                &mt LGUI A  &trans     &trans  &trans  &trans                  &trans  &trans  &trans  &trans          &trans
+                &trans      &trans     &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans          &trans
+                &kp LGUI    &kp LCTRL  &trans  &trans  &trans  &trans  &trans  &trans  &none   &none   &kp LG(LS(N4))  &trans
 #if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
                 &trans  &trans  &trans  &trans  &trans
 #elif defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
@@ -147,7 +147,7 @@
             display-name = "Mouse";
             bindings = <
                 &trans  &trans  &trans  &trans  &trans                  &trans    &trans     &trans     &trans     &trans
-                &trans  &trans  &trans  &trans  &trans                  &mkp MB5  &mkp LCLK  &mkp MCLK  &mkp RCLK  &mkp MB4
+                &trans  &trans  &trans  &trans  &trans                  &mkp MB4  &mkp LCLK  &mkp MCLK  &mkp RCLK  &mkp MB5
                 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans    &trans     &trans     &trans     &trans
                 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans    &none      &none      &trans     &trans
 #if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
@@ -161,10 +161,10 @@
         layer_3 {
             display-name = "Num";
             bindings = <
-                &kp N1         &kp N2        &kp N3     &kp N4       &kp N5                    &kp N6         &kp N7    &kp N8    &kp N9  &kp N0
-                &trans         &kp LS(SEMI)  &kp MINUS  &kp LS(SQT)  &kp FSLH                  &kp LS(MINUS)  &kp LEFT  &kp DOWN  &kp UP  &kp RIGHT
-                &kp F1         &kp F2        &kp F3     &kp F4       &kp F5    &trans  &trans  &kp F6         &kp F7    &kp F8    &kp F9  &kp F10
-                &mt LSHFT F11  &kp F12       &trans     &trans       &trans    &trans  &trans  &kp DEL        &none     &none     &trans  &trans
+                &kp N1        &kp N2        &kp N3     &kp N4       &kp N5                    &kp N6         &kp N7    &kp N8    &kp N9  &kp N0
+                &kp LCTRL     &kp LS(SEMI)  &kp MINUS  &kp LS(SQT)  &kp FSLH                  &kp LS(MINUS)  &kp LEFT  &kp DOWN  &kp UP  &kp RIGHT
+                &mt LSHFT F1  &kp F2        &kp F3     &kp F4       &kp F5    &trans  &trans  &kp F6         &kp F7    &kp F8    &kp F9  &mt RSHFT F10
+                &kp F11       &kp F12       &trans     &trans       &trans    &trans  &trans  &kp DEL        &none     &none     &trans  &kp DOT
 #if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
                 &trans  &trans  &trans  &trans  &trans
 #elif defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
@@ -176,10 +176,10 @@
         layer_4 {
             display-name = "Symbol";
             bindings = <
-                &kp PRCNT  &kp EXCL      &kp HASH    &kp DLLR      &kp LS(N6)                  &kp LS(EQUAL)  &kp RBKT    &kp NUHS    &kp LS(RBKT)  &kp LS(NUHS)
-                &kp TAB    &kp LS(N2)    &kp LS(N7)  &kp LS(LBKT)  &kp QMARK                   &jis_dash      &kp LS(N8)  &kp LS(N9)  &kp LBKT      &kp SQT
-                &kp HOME   &kp END       &kp PG_UP   &kp PG_DN     &kp EQUAL   &trans  &trans  &kp LS(INT1)   &kp LT      &kp GT      &kp INT3      &kp SEMI
-                &trans     &kp LS(INT3)  &trans      &trans        &trans      &trans  &trans  &trans         &none       &none       &kp FSLH      &trans
+                &kp PRCNT  &kp EXCL      &kp HASH    &kp DLLR      &kp LS(N6)                     &kp LS(EQUAL)  &kp RBKT    &kp NUHS    &kp LS(RBKT)  &kp LS(NUHS)
+                &kp TAB    &kp LS(N2)    &kp LS(N7)  &kp LS(LBKT)  &kp QMARK                      &jis_dash      &kp LS(N8)  &kp LS(N9)  &kp LBKT      &kp SQT
+                &kp HOME   &kp END       &kp PG_UP   &kp PG_DN     &kp LS(MINUS)  &trans  &trans  &kp LS(INT1)   &kp LT      &kp GT      &kp INT3      &kp SEMI
+                &trans     &kp LS(INT3)  &trans      &trans        &trans         &trans  &trans  &trans         &none       &none       &kp FSLH      &kp EQUAL
 #if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
                 &trans  &trans  &trans  &trans  &trans
 #elif defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
